@@ -1,0 +1,264 @@
+/* Review Analysis Page */
+.review-analysis-page {
+  margin-bottom: 60px;
+}
+
+.review-analysis-hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 16px;
+  margin-bottom: 40px;
+}
+
+.review-analysis-hero h1 {
+  margin: 0 0 8px 0;
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.review-analysis-hero p {
+  margin: 0;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* Tabs */
+.review-analysis-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 32px;
+  border-bottom: 2px solid #f0f0f0;
+  overflow-x: auto;
+  padding-bottom: 0;
+}
+
+.tab-button {
+  padding: 12px 24px;
+  background: white;
+  border: none;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  color: #666;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.tab-button:hover {
+  color: var(--brand, #0071e3);
+}
+
+.tab-button.active {
+  color: var(--brand, #0071e3);
+  border-bottom-color: var(--brand, #0071e3);
+}
+
+/* Tab Content */
+.review-analysis-content {
+  min-height: 400px;
+}
+
+.tab-pane {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Samples Tab */
+.samples-tab h2,
+.info-tab h2 {
+  font-size: 28px;
+  margin-top: 0;
+  margin-bottom: 8px;
+  color: #1a1a1a;
+}
+
+.samples-description,
+.info-tab p {
+  color: #666;
+  margin-bottom: 24px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.samples-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.sample-review-btn {
+  padding: 16px;
+  background: #f9fafb;
+  border: 2px solid #e5e5e5;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 100px;
+  justify-content: space-between;
+}
+
+.sample-review-btn:hover {
+  border-color: var(--brand, #0071e3);
+  background: #f0f7ff;
+  transform: translateY(-2px);
+}
+
+.sample-preview {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.4;
+}
+
+.sample-action {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--brand, #0071e3);
+}
+
+/* Info Tab */
+.info-tab {
+  max-width: 800px;
+}
+
+.info-section {
+  margin: 32px 0;
+  padding: 24px;
+  background: #f9fafb;
+  border-radius: 8px;
+  border-left: 4px solid var(--brand, #0071e3);
+}
+
+.info-section h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #1a1a1a;
+  font-size: 18px;
+}
+
+.info-section p {
+  margin: 0 0 12px 0;
+  color: #666;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.info-section ul {
+  margin: 0;
+  padding-left: 24px;
+}
+
+.info-section li {
+  margin: 8px 0;
+  color: #666;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.info-section li strong {
+  color: #1a1a1a;
+}
+
+.info-section.highlight {
+  background: linear-gradient(135deg, #fff5e1 0%, #ffe8cc 100%);
+  border-left-color: #ff9500;
+}
+
+.info-section.highlight h3 {
+  color: #ff6b00;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .review-analysis-hero {
+    padding: 40px 16px;
+  }
+
+  .review-analysis-hero h1 {
+    font-size: 28px;
+  }
+
+  .review-analysis-hero p {
+    font-size: 16px;
+  }
+
+  .review-analysis-tabs {
+    gap: 4px;
+  }
+
+  .tab-button {
+    padding: 10px 16px;
+    font-size: 13px;
+  }
+
+  .samples-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-section {
+    padding: 16px;
+    border-left-width: 3px;
+  }
+
+  .info-section h3 {
+    font-size: 16px;
+  }
+
+  .info-section p,
+  .info-section li {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .review-analysis-hero {
+    padding: 32px 12px;
+    margin-bottom: 24px;
+  }
+
+  .review-analysis-hero h1 {
+    font-size: 22px;
+  }
+
+  .review-analysis-hero p {
+    font-size: 14px;
+  }
+
+  .review-analysis-tabs {
+    gap: 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .tab-button {
+    padding: 8px 12px;
+    font-size: 12px;
+    flex-shrink: 0;
+  }
+
+  .samples-tab h2,
+  .info-tab h2 {
+    font-size: 20px;
+  }
+
+  .info-section {
+    margin: 16px 0;
+    padding: 12px;
+  }
+}

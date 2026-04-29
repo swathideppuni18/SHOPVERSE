@@ -1,0 +1,137 @@
+/* AI Search Bar Styles */
+.ai-search-container {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.ai-search-box {
+  display: flex;
+  gap: 8px;
+  background: white;
+  border: 2px solid var(--brand, #0071e3);
+  border-radius: 12px;
+  padding: 4px;
+  transition: all 0.3s ease;
+}
+
+.ai-search-box:hover {
+  box-shadow: 0 4px 12px rgba(0, 113, 227, 0.15);
+}
+
+.ai-search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 12px 16px;
+  font-size: 16px;
+  font-family: inherit;
+  background: transparent;
+}
+
+.ai-search-input::placeholder {
+  color: #999;
+}
+
+.ai-search-button {
+  padding: 12px 20px;
+  background: var(--brand, #0071e3);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ai-search-button:hover:not(:disabled) {
+  background: #0a5bd4;
+  transform: scale(1.05);
+}
+
+.ai-search-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Suggestions Dropdown */
+.ai-suggestions-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  margin-top: 8px;
+  max-height: 300px;
+  overflow-y: auto;
+  z-index: 100;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.ai-suggestion-item {
+  padding: 12px 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.2s ease;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.ai-suggestion-item:last-child {
+  border-bottom: none;
+}
+
+.ai-suggestion-item:hover,
+.ai-suggestion-item.highlighted {
+  background: #f5f5f5;
+  padding-left: 20px;
+}
+
+.suggestion-type-badge {
+  font-size: 16px;
+  min-width: 20px;
+}
+
+.suggestion-text {
+  flex: 1;
+  font-size: 14px;
+  color: #333;
+  word-break: break-word;
+}
+
+.suggestion-score {
+  font-size: 12px;
+  background: var(--brand, #0071e3);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ai-search-container {
+    max-width: 100%;
+  }
+
+  .ai-search-box {
+    gap: 4px;
+  }
+
+  .ai-search-input {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+
+  .ai-search-button {
+    padding: 10px 16px;
+    font-size: 16px;
+  }
+}
