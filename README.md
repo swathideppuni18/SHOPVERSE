@@ -1,6 +1,6 @@
-# Sales Savvy
+# dShopVerse
 
-Sales Savvy is a full-stack e-commerce application built with Spring Boot on the backend and React on the frontend. It includes JWT authentication, product browsing, cart and checkout flows, customer order history, and admin management for products and orders.
+dShopVerse is a full-stack e-commerce application built with Spring Boot on the backend and React on the frontend. It includes JWT authentication, product browsing, cart and checkout flows, customer order history, and admin management for products and orders.
 
 ## Overview
 
@@ -33,7 +33,7 @@ The backend exposes a REST API secured with JWT and role-based access control. D
 ## Project Structure
 
 ```text
-salesnavvy/
+dshopverse/
 ├─ backend/
 │  ├─ pom.xml
 │  ├─ Dockerfile
@@ -82,9 +82,9 @@ docker compose up --build
 
 This starts:
 
-- Frontend: http://localhost:5173
-- Backend API: http://localhost:8080
-- Swagger UI: http://localhost:8080/swagger-ui/index.html
+- Frontend: http://localhost:5174
+- Backend API: http://localhost:8081
+- Swagger UI: http://localhost:8081/swagger-ui/index.html
 
 To stop the stack:
 
@@ -102,7 +102,7 @@ mvn clean install
 mvn spring-boot:run
 ```
 
-Backend URL: http://localhost:8080
+Backend URL: http://localhost:8081
 
 ### Frontend
 
@@ -112,7 +112,9 @@ npm install
 npm run dev
 ```
 
-Frontend URL: http://localhost:5173
+Frontend URL: http://localhost:5175
+
+The frontend dev server uses a strict port so it does not silently fall back to another address. If you need to change it, set `VITE_PORT` in your local environment.
 
 ## Authentication
 
@@ -160,8 +162,8 @@ Roles:
 
 ## Swagger Documentation
 
-- Swagger UI: http://localhost:8080/swagger-ui/index.html
-- OpenAPI JSON: http://localhost:8080/v3/api-docs
+- Swagger UI: http://localhost:8081/swagger-ui/index.html
+- OpenAPI JSON: http://localhost:8081/v3/api-docs
 
 ## Seed Data
 
@@ -186,3 +188,4 @@ If the database already exists, the seed logic adds any missing products without
 - Catalog page: frontend/src/pages/HomePage.jsx
 - Landing page: frontend/src/pages/AboutPage.jsx
 - Routing: frontend/src/App.jsx
+"# SHOPVERSE" 
